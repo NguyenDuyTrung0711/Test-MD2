@@ -1,0 +1,36 @@
+/* ProductDetail.css */
+.detail-container {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.detail-card {
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid #e49696;
+    border-radius: 8px;
+    padding: 25px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.detail-card h2 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 10px;
+}
+
+.info-group {
+    margin: 15px 0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.info-label {
+    font-weight: bold;
+    color: #555;
+    min-width: 120px;
+    display: inline-block;
+}

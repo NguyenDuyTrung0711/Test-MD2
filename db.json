@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "name": "Phone 12",
+      "price": 19000001,
+      "description": "Iphone 12 mới 100%",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Phone 11",
+      "description": "Iphone 11 mới 99%",
+      "price": 15000000
+    },
+    {
+      "id": "3",
+      "name": "Samsung note 9",
+      "description": "Điện thoại mới nhất của samsung",
+      "price": 18000000
+    },
+    {
+      "name": "Ipon 17 siêu vip",
+      "price": "100000001",
+      "description": "Cực đỉnh siêu mượt đỉnh của chóp ",
+      "id": "a9f9"
+    }
+  ]
+}
